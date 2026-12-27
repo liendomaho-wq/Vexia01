@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/widget_hud_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/widget_label"
+        android:scaleType="fitCenter" />
+
+    <!-- Hitboxes alineadas con el HUD renderizado -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:weightSum="100">
+
+        <!-- Mitad izquierda: Orbe + MIC VOZ -> abrir Vexia escuchando -->
+        <TextView
+            android:id="@+id/widget_btn_mic"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="49"
+            android:background="@android:color/transparent"
+            android:contentDescription="Hablar con Vexia" />
+
+        <!-- Mitad derecha: arriba = [ Optimizar ] caché, abajo = refrescar telemetría -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="51"
+            android:orientation="vertical"
+            android:weightSum="100">
+
+            <TextView
+                android:id="@+id/widget_btn_refresh_top"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="20"
+                android:background="@android:color/transparent"
+                android:contentDescription="Actualizar telemetría" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="34"
+                android:orientation="horizontal"
+                android:weightSum="100">
+
+                <TextView
+                    android:id="@+id/widget_btn_optimize"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="50"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="Optimizar caché y basura" />
+
+                <TextView
+                    android:id="@+id/widget_btn_refresh_mid"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="50"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="Actualizar CPU y RAM" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/widget_btn_refresh_bottom"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="46"
+                android:background="@android:color/transparent"
+                android:contentDescription="Actualizar batería y red" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

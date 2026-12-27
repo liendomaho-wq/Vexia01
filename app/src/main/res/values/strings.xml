@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vexia</string>
+    <string name="a11y_service_label">Vexia · Control de pantalla</string>
+    <string name="notif_service_label">Vexia · Lectura de notificaciones</string>
+    <string name="a11y_desc">Permite a Vexia leer el texto visible (sin contraseñas) y ejecutar las acciones que le pidas dentro de otras aplicaciones: abrir menús, pulsar botones, escribir mensajes y navegar.</string>
+    <string name="idle_hint">Toca el orbe o pulsa para hablar</string>
+    <string name="btn_speak">Hablar</string>
+    <string name="btn_type_instruction">Escribir instrucción</string>
+    <string name="btn_live">Live</string>
+    <string name="btn_back">Volver</string>
+    <string name="title_chat">Conversación</string>
+    <string name="title_settings">Ajustes de Vexia</string>
+    <string name="title_new_instruction">Nueva instrucción</string>
+    <string name="title_flow_map">Mapa conceptual · en vivo</string>
+    <string name="live_listening">Te escucho…</string>
+    <string name="live_mute">Micrófono</string>
+    <string name="live_end">Colgar</string>
+    <string name="live_type">Escribir</string>
+    <string name="widget_label">Vexia · AI Agent HUD</string>
+    <string name="widget_desc">Orbe holográfico con voz rápida, optimizador real de caché, RAM, batería térmica y ping de red.</string>
+</resources>

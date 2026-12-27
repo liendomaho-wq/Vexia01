@@ -1,0 +1,6 @@
+{
+  "name": "Vexia",
+  "description": "Asistente personal de inteligencia artificial con voz, modo Live, mapa conceptual de razonamiento y acciones del teléfono.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
